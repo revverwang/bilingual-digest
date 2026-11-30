@@ -3,10 +3,18 @@
   <id>urn:uuid:0b2fe324-5efc-5f31-89b5-ac0d61903865</id>
   <title>国际热点 · 双语简报</title>
   <subtitle>每天 5 篇国际热点，本地模型逐段中英对照</subtitle>
-  <updated>2026-11-29T23:03:46Z</updated>
+  <updated>2026-11-30T23:03:54Z</updated>
   <author><name>Hermes Local Digest</name></author>
   <link rel="self" href="https://revverwang.github.io/bilingual-digest/opds-pages.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://revverwang.github.io/bilingual-digest/opds-pages.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
+  <entry>
+    <title>国际热点·双语简报 2026-12-01</title>
+    <id>urn:uuid:b051404a-467d-57b2-9fed-43f9ffcf5bb9</id>
+    <updated>2026-12-01T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 166 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-12-01-Bilingual-Digest.epub"/>
+  </entry>
   <entry>
     <title>国际热点·双语简报 2026-11-30</title>
     <id>urn:uuid:a83bed73-26f2-57f4-8f38-d45ddd2bb659</id>
