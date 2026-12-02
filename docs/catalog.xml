@@ -3,17 +3,33 @@
   <id>urn:uuid:0b2fe324-5efc-5f31-89b5-ac0d61903865</id>
   <title>国际热点 · 双语简报</title>
   <subtitle>每天 5 篇国际热点，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-01T23:06:08Z</updated>
+  <updated>2026-12-02T23:02:22Z</updated>
   <author><name>Hermes Local Digest</name></author>
   <link rel="self" href="https://revverwang.github.io/bilingual-digest/catalog.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://revverwang.github.io/bilingual-digest/catalog.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
     <title>SALP-Letter5-Bilingual</title>
     <id>urn:uuid:4bd90d41-6933-592b-b8af-452b7a3c7890</id>
-    <updated>2026-12-01T23:06:08Z</updated>
+    <updated>2026-12-02T23:02:22Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 2133 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/SALP-Letter5-Bilingual.epub"/>
+  </entry>
+  <entry>
+    <title>Liurun-2026-Evolution-Power</title>
+    <id>urn:uuid:9cdb0901-f257-5be3-aa40-66e09df3c81c</id>
+    <updated>2026-12-02T23:02:22Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 84 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/Liurun-2026-Evolution-Power.epub"/>
+  </entry>
+  <entry>
+    <title>国际热点·双语简报 2026-12-03</title>
+    <id>urn:uuid:96fb61af-e69a-56c3-8435-14009f59bf86</id>
+    <updated>2026-12-03T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 60 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-12-03-Bilingual-Digest.epub"/>
   </entry>
   <entry>
     <title>国际热点·双语简报 2026-12-02</title>
