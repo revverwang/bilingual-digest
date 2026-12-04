@@ -3,14 +3,14 @@
   <id>urn:uuid:0b2fe324-5efc-5f31-89b5-ac0d61903865</id>
   <title>国际热点 · 双语简报</title>
   <subtitle>每天 5 篇国际热点，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-03T23:05:32Z</updated>
+  <updated>2026-12-04T23:05:04Z</updated>
   <author><name>Hermes Local Digest</name></author>
   <link rel="self" href="https://revverwang.github.io/bilingual-digest/opds-pages.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://revverwang.github.io/bilingual-digest/opds-pages.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
     <title>SALP-Letter5-Bilingual</title>
     <id>urn:uuid:4bd90d41-6933-592b-b8af-452b7a3c7890</id>
-    <updated>2026-12-03T23:05:32Z</updated>
+    <updated>2026-12-04T23:05:04Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 2133 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/SALP-Letter5-Bilingual.epub"/>
@@ -18,10 +18,18 @@
   <entry>
     <title>Liurun-2026-Evolution-Power</title>
     <id>urn:uuid:9cdb0901-f257-5be3-aa40-66e09df3c81c</id>
-    <updated>2026-12-03T23:05:32Z</updated>
+    <updated>2026-12-04T23:05:04Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 84 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/Liurun-2026-Evolution-Power.epub"/>
+  </entry>
+  <entry>
+    <title>国际热点·双语简报 2026-12-05</title>
+    <id>urn:uuid:069bd1a5-f417-5d94-b414-b129cae2d805</id>
+    <updated>2026-12-05T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 63 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-12-05-Bilingual-Digest.epub"/>
   </entry>
   <entry>
     <title>国际热点·双语简报 2026-12-04</title>
@@ -78,6 +86,14 @@
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 62 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-11-28-Bilingual-Digest.epub"/>
+  </entry>
+  <entry>
+    <title>SpaceX-CFO-Interview</title>
+    <id>urn:uuid:f2e430f2-bb05-5501-b2eb-cf65842140a4</id>
+    <updated>2026-11-27T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 167 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-11-27-SpaceX-CFO-Interview.epub"/>
   </entry>
   <entry>
     <title>Dan Koe·双语专栏 2026-11-27</title>
