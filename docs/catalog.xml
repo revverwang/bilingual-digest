@@ -3,14 +3,14 @@
   <id>urn:uuid:0b2fe324-5efc-5f31-89b5-ac0d61903865</id>
   <title>国际热点 · 双语简报</title>
   <subtitle>每天 5 篇国际热点，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-07T23:06:41Z</updated>
+  <updated>2026-12-08T23:09:27Z</updated>
   <author><name>Hermes Local Digest</name></author>
   <link rel="self" href="https://revverwang.github.io/bilingual-digest/catalog.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://revverwang.github.io/bilingual-digest/catalog.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
     <title>SALP-Letter5-Bilingual</title>
     <id>urn:uuid:4bd90d41-6933-592b-b8af-452b7a3c7890</id>
-    <updated>2026-12-07T23:06:41Z</updated>
+    <updated>2026-12-08T23:09:27Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 2133 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/SALP-Letter5-Bilingual.epub"/>
@@ -18,10 +18,42 @@
   <entry>
     <title>Liurun-2026-Evolution-Power</title>
     <id>urn:uuid:9cdb0901-f257-5be3-aa40-66e09df3c81c</id>
-    <updated>2026-12-07T23:06:41Z</updated>
+    <updated>2026-12-08T23:09:27Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 84 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/Liurun-2026-Evolution-Power.epub"/>
+  </entry>
+  <entry>
+    <title>LaoDan-Korean-War-Series-Complete</title>
+    <id>urn:uuid:48a1407f-992d-5be3-8524-97c67135c365</id>
+    <updated>2026-12-08T23:09:27Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 795 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/LaoDan-Korean-War-Series-Complete.epub"/>
+  </entry>
+  <entry>
+    <title>国际热点·双语简报 2026-12-09</title>
+    <id>urn:uuid:a79c5743-ac34-5786-9ee3-f3dc52f9b323</id>
+    <updated>2026-12-09T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 208 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-12-09-Bilingual-Digest.epub"/>
+  </entry>
+  <entry>
+    <title>Cross-Dept-Collaboration</title>
+    <id>urn:uuid:244eb728-7c63-50b2-869c-934ad886a242</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 176 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-12-08-Cross-Dept-Collaboration.epub"/>
+  </entry>
+  <entry>
+    <title>China-2036-Population-Housing</title>
+    <id>urn:uuid:0fd68296-8cc0-5aee-9d52-260505939cda</id>
+    <updated>2026-12-08T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 151 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-12-08-China-2036-Population-Housing.epub"/>
   </entry>
   <entry>
     <title>国际热点·双语简报 2026-12-08</title>
@@ -158,6 +190,14 @@
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 103 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-11-24-Bilingual-Digest.epub"/>
+  </entry>
+  <entry>
+    <title>Zhou-Enlai-Reporting-Method</title>
+    <id>urn:uuid:620bd8d9-eb68-5650-bdd9-69f05545035e</id>
+    <updated>2026-11-23T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 188 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://revverwang.github.io/bilingual-digest/books/2026-11-23-Zhou-Enlai-Reporting-Method.epub"/>
   </entry>
   <entry>
     <title>国际热点·双语简报 2026-11-23</title>
