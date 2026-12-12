@@ -3,14 +3,22 @@
   <id>urn:uuid:0b2fe324-5efc-5f31-89b5-ac0d61903865</id>
   <title>国际热点 · 双语简报</title>
   <subtitle>每天 5 篇国际热点，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-09T23:02:06Z</updated>
+  <updated>2026-12-12T06:37:59Z</updated>
   <author><name>Hermes Local Digest</name></author>
   <link rel="self" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
+    <title>Zhihu-Historical-Stories-Q651580200</title>
+    <id>urn:uuid:e6f12355-db90-5d25-8d13-e3df8f0a3edf</id>
+    <updated>2026-12-12T06:37:59Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 536 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Historical-Stories-Q651580200.epub"/>
+  </entry>
+  <entry>
     <title>SALP-Letter5-Bilingual</title>
     <id>urn:uuid:4bd90d41-6933-592b-b8af-452b7a3c7890</id>
-    <updated>2026-12-09T23:02:06Z</updated>
+    <updated>2026-12-12T06:37:59Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 2133 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/SALP-Letter5-Bilingual.epub"/>
@@ -18,7 +26,7 @@
   <entry>
     <title>Liurun-2026-Evolution-Power</title>
     <id>urn:uuid:9cdb0901-f257-5be3-aa40-66e09df3c81c</id>
-    <updated>2026-12-09T23:02:06Z</updated>
+    <updated>2026-12-12T06:37:59Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 84 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Liurun-2026-Evolution-Power.epub"/>
@@ -26,10 +34,18 @@
   <entry>
     <title>LaoDan-Korean-War-Series-Complete</title>
     <id>urn:uuid:48a1407f-992d-5be3-8524-97c67135c365</id>
-    <updated>2026-12-09T23:02:06Z</updated>
+    <updated>2026-12-12T06:37:59Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 795 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/LaoDan-Korean-War-Series-Complete.epub"/>
+  </entry>
+  <entry>
+    <title>国际热点·双语简报 2026-12-12</title>
+    <id>urn:uuid:9c0f66af-7921-50d2-b9a2-f8a24c2b0a52</id>
+    <updated>2026-12-12T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 108 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-12-12-Bilingual-Digest.epub"/>
   </entry>
   <entry>
     <title>国际热点·双语简报 2026-12-10</title>
@@ -38,6 +54,14 @@
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 177 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-12-10-Bilingual-Digest.epub"/>
+  </entry>
+  <entry>
+    <title>Anthropic-President-Interview</title>
+    <id>urn:uuid:d416c259-f32e-5c7e-9f8e-9dab72e939da</id>
+    <updated>2026-12-10T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 125 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-12-10-Anthropic-President-Interview.epub"/>
   </entry>
   <entry>
     <title>国际热点·双语简报 2026-12-09</title>
@@ -70,6 +94,14 @@
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 235 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-12-08-Bilingual-Digest.epub"/>
+  </entry>
+  <entry>
+    <title>SpaceX-Director-Interview</title>
+    <id>urn:uuid:3cc252c4-f6ff-5833-8217-bb5cf84fb4e8</id>
+    <updated>2026-12-07T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 88 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2026-12-07-SpaceX-Director-Interview.epub"/>
   </entry>
   <entry>
     <title>国际热点·双语简报 2026-12-07</title>
