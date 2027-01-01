@@ -3,14 +3,14 @@
   <id>urn:uuid:0b2fe324-5efc-5f31-89b5-ac0d61903865</id>
   <title>国际热点 · 双语简报</title>
   <subtitle>每天 5 篇国际热点，本地模型逐段中英对照</subtitle>
-  <updated>2026-12-31T23:06:40Z</updated>
+  <updated>2027-01-01T23:04:13Z</updated>
   <author><name>Hermes Local Digest</name></author>
   <link rel="self" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <link rel="start" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/opds.xml" type="application/atom+xml;profile=opds-catalog;kind=acquisition"/>
   <entry>
     <title>Zhihu-World-Essence-Q294801407</title>
     <id>urn:uuid:a390ed71-b541-5999-9a62-72776cc818b0</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 2711 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-World-Essence-Q294801407.epub"/>
@@ -18,31 +18,55 @@
   <entry>
     <title>Is-Strategy-Q1928051539848701917</title>
     <id>urn:uuid:d870bc23-7271-5873-bc08-2acd4c2599dd</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 259 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-What-Is-Strategy-Q1928051539848701917.epub"/>
   </entry>
   <entry>
+    <title>Zhihu-Unforgettable-Book-Endings-Q1988968595842168788</title>
+    <id>urn:uuid:85ce58ad-46e9-556e-9958-3190ce1d9489</id>
+    <updated>2027-01-01T23:04:13Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 129 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Unforgettable-Book-Endings-Q1988968595842168788.epub"/>
+  </entry>
+  <entry>
     <title>Zhihu-Tragic-War-Scenes-Q427460993</title>
     <id>urn:uuid:e6d9527a-ae23-562a-96bf-29a4b5cf77fb</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 575 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Tragic-War-Scenes-Q427460993.epub"/>
   </entry>
   <entry>
+    <title>Zhihu-Top-Cognition-Q2097982004293800831</title>
+    <id>urn:uuid:2c2e8bf8-cb4b-5cd5-bbdc-675694471044</id>
+    <updated>2027-01-01T23:04:13Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 442 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Top-Cognition-Q2097982004293800831.epub"/>
+  </entry>
+  <entry>
     <title>Zhihu-Top-Career-Skill-Q2060339236742729799</title>
     <id>urn:uuid:e25d8ea4-f5b9-5079-8c35-fb0986ff8582</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 617 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Top-Career-Skill-Q2060339236742729799.epub"/>
   </entry>
   <entry>
+    <title>Zhihu-Tiger-Parenting-or-Let-Be-Q2119089352865273169</title>
+    <id>urn:uuid:bf3214fb-167a-5f36-bb60-7118231d6e22</id>
+    <updated>2027-01-01T23:04:13Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 133 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Tiger-Parenting-or-Let-Be-Q2119089352865273169.epub"/>
+  </entry>
+  <entry>
     <title>Zhihu-Thinking-Gap-Q596249876</title>
     <id>urn:uuid:c6d6f09a-12ee-5ac2-81a6-c79aba8c5c7b</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 367 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Thinking-Gap-Q596249876.epub"/>
@@ -50,7 +74,7 @@
   <entry>
     <title>Zhihu-Strong-Work-Performance-Q5698658367</title>
     <id>urn:uuid:ec12e567-e05f-5493-a30c-0a950d15e91d</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 697 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Strong-Work-Performance-Q5698658367.epub"/>
@@ -58,7 +82,7 @@
   <entry>
     <title>Zhihu-Strong-Mindset-Q1956914498033128390</title>
     <id>urn:uuid:1c1518e8-f2f6-5c02-a8ad-a5e1246be292</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 1792 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Strong-Mindset-Q1956914498033128390.epub"/>
@@ -66,7 +90,7 @@
   <entry>
     <title>Zhihu-Strange-Historical-Events-Q640836872</title>
     <id>urn:uuid:73aafbcf-dc0c-56bc-ad18-c2e3fd70522e</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 286 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Strange-Historical-Events-Q640836872.epub"/>
@@ -74,7 +98,7 @@
   <entry>
     <title>Zhihu-Sky-Visitors-UFO-2026</title>
     <id>urn:uuid:85a9fe98-b9db-579a-92d7-69f6c148ab65</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 15080 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Sky-Visitors-UFO-2026.epub"/>
@@ -82,7 +106,7 @@
   <entry>
     <title>Zhihu-Report-Work-Clearly-Q1945140423585698247</title>
     <id>urn:uuid:0355a4d2-dfe9-5d5d-a4bb-9caa708bbcf3</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 493 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Report-Work-Clearly-Q1945140423585698247.epub"/>
@@ -90,7 +114,7 @@
   <entry>
     <title>Zhihu-Problem-Solving-Q1921529972352320512</title>
     <id>urn:uuid:d6d4e463-8c02-5f6a-a7c0-0fe08edda957</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 1449 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Problem-Solving-Q1921529972352320512.epub"/>
@@ -98,7 +122,7 @@
   <entry>
     <title>Zhihu-Political-Dialogue-Q663491800</title>
     <id>urn:uuid:6df20483-c825-56a8-954d-58d5a1e7e9b2</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 140 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Political-Dialogue-Q663491800.epub"/>
@@ -106,7 +130,7 @@
   <entry>
     <title>Zhihu-People-Reading-Q369993895</title>
     <id>urn:uuid:0b92b831-ab8b-5eaa-b905-659ed775d275</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 1036 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-People-Reading-Q369993895.epub"/>
@@ -114,7 +138,7 @@
   <entry>
     <title>First-Principles-Q64080129</title>
     <id>urn:uuid:0283f1c3-483e-5098-b648-a30a69ee2e6d</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 1217 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Musk-First-Principles-Q64080129.epub"/>
@@ -122,7 +146,7 @@
   <entry>
     <title>Zhihu-Minimal-Life-Advice-Q411884459</title>
     <id>urn:uuid:3cf6eb3c-4c2f-5c51-a802-9deda4398e6f</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 6889 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Minimal-Life-Advice-Q411884459.epub"/>
@@ -130,7 +154,7 @@
   <entry>
     <title>Zhihu-Military-vs-Strategist-Q659350457</title>
     <id>urn:uuid:3f40c95b-2cc7-575b-9112-c6b6a080bc8d</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 224 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Military-vs-Strategist-Q659350457.epub"/>
@@ -138,7 +162,7 @@
   <entry>
     <title>Zhihu-Management-Key-Skill-Q2003785545638245689</title>
     <id>urn:uuid:b5b0dda8-8d02-5f61-bedb-384f214cd052</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 184 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Management-Key-Skill-Q2003785545638245689.epub"/>
@@ -146,7 +170,7 @@
   <entry>
     <title>Zhihu-Learn-From-Great-Leaders-Q14471919865</title>
     <id>urn:uuid:ca2e88c2-adeb-5a4e-bd1c-278bc0387526</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 1240 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Learn-From-Great-Leaders-Q14471919865.epub"/>
@@ -154,7 +178,7 @@
   <entry>
     <title>Zhihu-Leadership-Essence-Q1929530015399261777</title>
     <id>urn:uuid:d2a80db2-0ff1-5ce3-ab17-d16c9688e245</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 384 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Leadership-Essence-Q1929530015399261777.epub"/>
@@ -162,7 +186,7 @@
   <entry>
     <title>Material-Q2042351697251545218</title>
     <id>urn:uuid:c5970f23-6eb8-5cfe-8de5-c0e69adfc734</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 850 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Lead-Material-Q2042351697251545218.epub"/>
@@ -170,7 +194,7 @@
   <entry>
     <title>Zhihu-Is-More-Reading-Better-Q2119724684799431350</title>
     <id>urn:uuid:683a9511-6d3e-51ec-ab2d-db721ff023dd</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 283 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Is-More-Reading-Better-Q2119724684799431350.epub"/>
@@ -178,15 +202,23 @@
   <entry>
     <title>Zhihu-Insight-Essence-Q1913911067534418510</title>
     <id>urn:uuid:23db3502-6f66-54bc-b201-dc020760555d</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 2006 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Insight-Essence-Q1913911067534418510.epub"/>
   </entry>
   <entry>
+    <title>Zhihu-Influential-Speeches-Q21055587</title>
+    <id>urn:uuid:a21d9ca7-04ff-53ff-a463-f829ae6e2bba</id>
+    <updated>2027-01-01T23:04:13Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 693 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Influential-Speeches-Q21055587.epub"/>
+  </entry>
+  <entry>
     <title>Zhihu-How-to-Play-Politics-Q25873832</title>
     <id>urn:uuid:b77ff1d1-6043-5072-9f9f-02e525dfa104</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 468 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-How-to-Play-Politics-Q25873832.epub"/>
@@ -194,7 +226,7 @@
   <entry>
     <title>Zhihu-Historical-Stories-Q651580200</title>
     <id>urn:uuid:e6f12355-db90-5d25-8d13-e3df8f0a3edf</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 536 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Historical-Stories-Q651580200.epub"/>
@@ -202,7 +234,7 @@
   <entry>
     <title>Zhihu-Historical-Foresight-Q23126277</title>
     <id>urn:uuid:6e899e46-2233-5afa-9872-476b0eb2c9e0</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 1251 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Historical-Foresight-Q23126277.epub"/>
@@ -210,7 +242,7 @@
   <entry>
     <title>Cognition-Traits-Q1955952667529545081</title>
     <id>urn:uuid:206279dc-07e4-50d4-b4b1-8a7e886a16eb</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 1378 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-High-Cognition-Traits-Q1955952667529545081.epub"/>
@@ -218,7 +250,7 @@
   <entry>
     <title>Zhihu-Great-Person-Q1931119626839897171</title>
     <id>urn:uuid:55ff11a7-1763-523e-8fc4-a9d4ebc76b10</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 181 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Great-Person-Q1931119626839897171.epub"/>
@@ -226,7 +258,7 @@
   <entry>
     <title>Zhihu-Excellent-Traits-Q12275600154</title>
     <id>urn:uuid:34e33ade-4f7e-5af5-8fb3-6c9acdf198a6</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 121 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Excellent-Traits-Q12275600154.epub"/>
@@ -234,7 +266,7 @@
   <entry>
     <title>Zhihu-Epiphany-Quotes-Q566420596</title>
     <id>urn:uuid:0fdf5732-f0d2-558f-8fd8-40028ace5a06</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 7006 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Epiphany-Quotes-Q566420596.epub"/>
@@ -242,7 +274,7 @@
   <entry>
     <title>Zhihu-Efficient-Learning-Q1990003590257997671</title>
     <id>urn:uuid:e248f3bb-0042-5e01-83ea-2530682b824c</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 528 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Efficient-Learning-Q1990003590257997671.epub"/>
@@ -250,7 +282,7 @@
   <entry>
     <title>Ability-Q524777137</title>
     <id>urn:uuid:b2de5420-c0ca-55b4-8a02-b26b1a0455d8</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 1736 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Core-Ability-Q524777137.epub"/>
@@ -258,15 +290,23 @@
   <entry>
     <title>Zhihu-Compound-Life-Q2026863661814171533</title>
     <id>urn:uuid:d65da76e-adce-5e5a-a28e-549b1fdf7996</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 125 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Compound-Life-Q2026863661814171533.epub"/>
   </entry>
   <entry>
+    <title>Zhihu-China-Modern-Lagging-Q1991812209127486342</title>
+    <id>urn:uuid:a0c2b8ec-3e15-5f80-90f0-84c64df7bfd7</id>
+    <updated>2027-01-01T23:04:13Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 2569 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-China-Modern-Lagging-Q1991812209127486342.epub"/>
+  </entry>
+  <entry>
     <title>Zhihu-Bizarre-True-Stories-Q1945808326895068078</title>
     <id>urn:uuid:ab96fe0c-2a12-5e00-ae6c-964d0d344f8d</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 282 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Bizarre-True-Stories-Q1945808326895068078.epub"/>
@@ -274,7 +314,7 @@
   <entry>
     <title>Learning-Method</title>
     <id>urn:uuid:f431036a-6f37-5462-aa44-54d16437ad76</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 668 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Best-Learning-Method.epub"/>
@@ -282,7 +322,7 @@
   <entry>
     <title>Zhihu-Awesome-Thinking-Models-Q9115866072</title>
     <id>urn:uuid:c9c9de37-ac05-5862-9f18-25cf2476b7d0</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 249 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Awesome-Thinking-Models-Q9115866072.epub"/>
@@ -290,7 +330,7 @@
   <entry>
     <title>Zhihu-Addictive-Learning-Methods-Q30178891</title>
     <id>urn:uuid:f2ca49d3-2a35-5d52-9907-e5428cf9fc87</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 4816 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-Addictive-Learning-Methods-Q30178891.epub"/>
@@ -298,7 +338,7 @@
   <entry>
     <title>Zhihu-AI-Era-Ability-Q2026056884801520039</title>
     <id>urn:uuid:553b3abe-5ca0-5d8d-9203-ced3d68d9dab</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 723 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Zhihu-AI-Era-Ability-Q2026056884801520039.epub"/>
@@ -306,7 +346,7 @@
   <entry>
     <title>SALP-Letter5-Bilingual</title>
     <id>urn:uuid:4bd90d41-6933-592b-b8af-452b7a3c7890</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 2133 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/SALP-Letter5-Bilingual.epub"/>
@@ -314,7 +354,7 @@
   <entry>
     <title>Liurun-2026-Evolution-Power</title>
     <id>urn:uuid:9cdb0901-f257-5be3-aa40-66e09df3c81c</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 84 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/Liurun-2026-Evolution-Power.epub"/>
@@ -322,10 +362,58 @@
   <entry>
     <title>LaoDan-Korean-War-Series-Complete</title>
     <id>urn:uuid:48a1407f-992d-5be3-8524-97c67135c365</id>
-    <updated>2026-12-31T23:06:40Z</updated>
+    <updated>2027-01-01T23:04:13Z</updated>
     <author><name>Hermes Local Digest</name></author>
     <content type="text">EPUB · 795 KB</content>
     <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/LaoDan-Korean-War-Series-Complete.epub"/>
+  </entry>
+  <entry>
+    <title>Tianya-Gods-Zhihu-Illustrated</title>
+    <id>urn:uuid:1006911d-261e-5f0a-a3d8-ae84b0832652</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 26700 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2027-01-02-Tianya-Gods-Zhihu-Illustrated.epub"/>
+  </entry>
+  <entry>
+    <title>国际热点·双语简报 2027-01-02</title>
+    <id>urn:uuid:4ea626d4-77fd-5855-a466-fd6d024e11fa</id>
+    <updated>2027-01-02T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 305 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2027-01-02-Bilingual-Digest.epub"/>
+  </entry>
+  <entry>
+    <title>ZhenYouyu-2027-Speech-Illustrated</title>
+    <id>urn:uuid:d6402f48-5f00-501e-8142-812898bf5139</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 4907 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2027-01-01-ZhenYouyu-2027-Speech-Illustrated.epub"/>
+  </entry>
+  <entry>
+    <title>Nadra-Golden-Age-Living</title>
+    <id>urn:uuid:20e833d7-ef76-5dc5-a2de-a8073f6e6df1</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 789 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2027-01-01-Nadra-Golden-Age-Living.epub"/>
+  </entry>
+  <entry>
+    <title>Musk-AI-2027-Bilingual</title>
+    <id>urn:uuid:6ca3663f-84cd-5b4c-b950-243615f5c8dc</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 1861 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2027-01-01-Musk-AI-2027-Bilingual.epub"/>
+  </entry>
+  <entry>
+    <title>Dan Koe·双语专栏 2027-01-01</title>
+    <id>urn:uuid:64488839-f50d-571c-aba8-efbb1cb75002</id>
+    <updated>2027-01-01T00:00:00Z</updated>
+    <author><name>Hermes Local Digest</name></author>
+    <content type="text">EPUB · 149 KB</content>
+    <link rel="http://opds-spec.org/acquisition" type="application/epub+zip" href="https://cdn.jsdelivr.net/gh/revverwang/bilingual-digest@main/docs/books/2027-01-01-Dan-Koe-Weekly.epub"/>
   </entry>
   <entry>
     <title>国际热点·双语简报 2027-01-01</title>
